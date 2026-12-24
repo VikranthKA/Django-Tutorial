@@ -5,3 +5,5 @@ urlpatterns = [
     path('',views.home,name='shop-home'),
     path('products/',views.products,name='shop-products')
 ]
+
+# 1:09:10
