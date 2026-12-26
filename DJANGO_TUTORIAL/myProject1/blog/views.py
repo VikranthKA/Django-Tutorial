@@ -14,3 +14,6 @@ def user_profile(request,username):
 
 def article_by_year(request,year):
     return HttpResponse(f"<h1>Articles from the year {year}</h1>")
+
+def article_details(request,year,month):
+    return HttpResponse(f"<h1>Articles from {month}/{year}</h1>")

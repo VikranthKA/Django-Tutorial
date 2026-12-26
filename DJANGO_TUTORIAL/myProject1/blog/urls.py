@@ -6,5 +6,6 @@ urlpatterns = [
     # path('about/',views.about,name='blog-about')
     path('post/<int:post_id>/',views.post_details,name='blog-post-details'),
     path('user/<str:username>/',views.user_profile,name='blog-user-profile'),
+    path('article/<int:year>/<str:month>/',views.article_details,name='blog-article-details'),
     re_path(r'^article/(?P<year>[0-9]{4})/$',views.article_by_year,name='blog-article-by-year')
 ]
